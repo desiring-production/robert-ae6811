@@ -1,0 +1,34 @@
+Credits for the drive in Robert's film.
+
+The cars in out/cars.blend. Each was resized, given new paint, glass and lamps, and had badges, logos and number plates removed.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+concept: "Car Concept" by Eric Chadwick, copyright 2024 Darmstadt Graphics Group GmbH, CC BY 4.0, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept (Khronos logos removed)
+wagon: "Roadjack Wagon" by Bexxie, CC BY 4.0, https://sketchfab.com/3d-models/2b734bf738dc405998c2074953965cc6 (through Objaverse)
+pickup: "1983 Chevrolet C10" by korsun, CC BY 4.0, https://sketchfab.com/3d-models/14116da06a65420db32b585466061d31 (through Objaverse)
+sedan: "80 American Sedan - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/892b2684fb37442299bfad9222cf331c (through Objaverse)
+taxi: "2001 Crown Victoria Taxi Game Prop" by haoliu95, CC BY 4.0, https://sketchfab.com/3d-models/2429a825ff1646568e8e6e1453f9c501 (through Objaverse)
+van: "Old Chevy van - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/09d718c9cf72401b8534d265a06a803f (through Objaverse)
+executive: "88 American Sedan - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/8509a7f82665442592627940b7a1cfab (through Objaverse)
+estate: "'80s Generic USA Station wagon - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/aa0becb6e854422596cac6b21bf79787 (through Objaverse)
+police: "80s Generic police car - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/61766c1e6e1e4b2b803c174f33433a74 (through Objaverse)
+suv: "60s Classic American SUV - Low poly model" by DanielZhabotinsky, CC BY 4.0, https://sketchfab.com/3d-models/22015d1863d6455aa31cfd738b972c50 (through Objaverse)
+cruiser: "Chevrolet Impala 2009 Sedan (Old)" by MACCGI, CC BY 4.0, https://sketchfab.com/3d-models/35a1d4c543174abab8ae05a49612bdd3 (through Objaverse)
+crossover: "Range Rover Evoque" by minghau, CC BY 4.0, https://sketchfab.com/3d-models/e0bb09118ab84fe0a0530bd0df2fd74a (through Objaverse)
+delivery: "FedEx van" by movartD, CC BY 4.0, https://sketchfab.com/3d-models/554a6a4d30d342f2aca8735aaa69f954 (through Objaverse)
+bus: "Generic Town Bus" by own.guest, CC BY 4.0, https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd (through Objaverse)
+motorhome: "FREE GMC Motorhome reimagined low poly" by karolmiklas, CC BY 4.0, https://sketchfab.com/3d-models/6hiH0iyDqXqtdD9wbqSbyLLhKmz (through Objaverse)
+muscle: "Muscle car n°1" by jonathangeoffroy, CC BY 4.0, https://sketchfab.com/3d-models/28f4c220763242cf9cd41206f703953c (through Objaverse)
+spider: "Fiat 850 Spider" by lucassoler, CC BY 4.0, https://sketchfab.com/3d-models/8ea03b3cbb9f439ea82a68ddbeb5f6ae (through Objaverse)
+modsedan, modsuv, modvan, modhatch, modpickup: "Generic passenger car pack" by comrade1280, CC BY 4.0, https://sketchfab.com/3d-models/20f9af9b8a404d5cb022ac6fe87f21f5 (through Objaverse)
+
+STREET (street.py, all CC0 1.0 from polyhaven.com, fetched by street_get.py)
+  Sky: wasteland_clouds_puresky. Surfaces: asphalt_04, asphalt_02, concrete_floor_worn_001, floor_pavement, white_stucco, white_plaster_02,
+  coast_sand_01, dense_sand, palm_bark, palm_tree_bark, sparse_grass, leafy_grass.
+  Props: fire_hydrant, outdoor_table_chair_set_01, utility_box_01, utility_box_02, covered_car, trashbag.
+  Hotels, towers, palms, plants, lamps, signals, lifeguard towers, ramp: made in the scripts.
+couch_tex/fabric_leather_02_*, leather_crop*: Poly Haven "Fabric Leather 02", Rob Tuytel, CC0, https://polyhaven.com/a/fabric_leather_02
+couch_tex/asphalt_02_*: Poly Haven "Asphalt 02", Rob Tuytel, CC0, https://polyhaven.com/a/asphalt_02 (test pictures only)
+couch, his body: posed from the MakeHuman base mesh, rig, weights and targets, CC0, https://github.com/makehumancommunity/makehuman
+couch, everything else (couch, frame, wheels, tyres, controller, clothes, hair, plate, popcorn): our own, made in couch*.py and src/dualsense.py
+Walkers and driver: posed from the MakeHuman base mesh, CC0 1.0.

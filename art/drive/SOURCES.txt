@@ -1,0 +1,4 @@
+model.bin  Built by src/drive/model.py. The driver's body is posed from the MakeHuman base mesh, rig, weights and
+           macro targets (makehumancommunity/makehuman, makehuman/data), released CC0 1.0. Licence text: src/drive/mh/LICENSE.md.
+           Clothes, hair, controller and couch are original, made in that script.
+Everything else in the set (sky, road, hotels, signs, palms, cars, birds) is drawn in code.

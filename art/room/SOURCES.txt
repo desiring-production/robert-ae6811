@@ -1,0 +1,3 @@
+wood.jpg, wood-rough.jpg: Poly Haven "Black Walnut Veneer 02", CC0, https://polyhaven.com/a/black_walnut_veneer_02
+wall-nor.jpg: Poly Haven "White Plaster 02", CC0, https://polyhaven.com/a/white_plaster_02
+pad.bin: our own model of the DualSense, outline and proportions measured from reference photos, baked by src/dualsense.py <work dir> art/room/pad.bin
